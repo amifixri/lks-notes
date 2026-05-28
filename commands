@@ -1,0 +1,14 @@
+---Linux Basic---
+pwd: Menampilkan lokasi direktori saat ini.
+ls: Melihat isi folder.
+cd: Berpindah direktori.
+mkdir: Membuat direktori.
+touch: Membuat file.
+cp: Menyalin file.
+mv: Memindahkan file.
+rm: Menghapus file.
+cat: Melihat file.
+nano: Mengedit file
+vim: 
+clear: 
+history:
