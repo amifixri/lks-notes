@@ -12,3 +12,11 @@ nano: Mengedit file
 vim: 
 clear: 
 history:
+
+---File Management---
+find / -name : Mencari nama file
+tar -cvf : Compress file
+tar -xvf : Compress file
+chmod 755 : Owner full akses, lainnya read & execute.
+chmod -R 755 : Mengubah semua isi folder.
+chmod 644 index.html : Owner bisa edit, lainnya hanya baca.
