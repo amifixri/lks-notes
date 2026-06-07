@@ -1,0 +1,4 @@
+pakai
+RsaCtfTool
+
+python3 RsaCtfTool.py --publickey pub.pem --uncipherfile flag.enc
